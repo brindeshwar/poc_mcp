@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This repository has moved.** It is now `services/hub` in
+> [brindeshwar/meeting-hub-poc](https://github.com/brindeshwar/meeting-hub-poc/tree/main/services/hub),
+> with its full history, together with the hub, the Slack bot and the Jira service.
+> This repository is archived (read-only) and no longer maintained.
+
 # ListenLoom Meeting Hub (MCP server)
 
 [![CI](https://github.com/brindeshwar/poc_mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/brindeshwar/poc_mcp/actions/workflows/ci.yml)
